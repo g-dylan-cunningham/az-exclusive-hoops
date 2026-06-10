@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Google Sheets / Apps Script CRM
+
+The MVP uses Google Sheets as the lightweight source of truth and Apps Script as the backend automation layer.
+
+- Apps Script source: [`apps-script/Code.gs`](apps-script/Code.gs)
+- Sheet schema and setup notes: [`docs/google-sheets-schema.md`](docs/google-sheets-schema.md)
+
+Create a Google Sheet, attach the Apps Script, paste `apps-script/Code.gs`, then run `setupWorkbook()` once from the Apps Script editor to generate the tabs and header rows.
+
 ## Getting Started
 
 First, run the development server:
